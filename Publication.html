@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications | Chanheung Cho</title>
+  <meta name="description" content="Journal publications by Chanheung Cho, organized by publication year.">
+  <link rel="icon" type="image/png" href="/assets/favicons/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg">
+  <link rel="shortcut icon" href="/assets/favicons/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+  <style>
+    :root {
+      --ink: #202a35;
+      --muted: #5a6572;
+      --link: #245578;
+      --rule: #dce2e7;
+      --nav-bg: #f8f8f8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR",
+                   "Malgun Gothic", Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--link); }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    .site-nav {
+      background: var(--nav-bg);
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .nav-inner {
+      max-width: 950px;
+      padding: 0 15px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-inner a {
+      display: block;
+      padding: 14px 15px 12px;
+      border-bottom: 2px solid transparent;
+      color: #555;
+      font-size: 16px;
+      text-decoration: none;
+      line-height: 22px;
+    }
+    .nav-inner a:hover { color: #222; }
+    .nav-inner a[aria-current="page"] {
+      color: var(--ink);
+      border-bottom-color: var(--link);
+      font-weight: 600;
+    }
+    .publications-page {
+      max-width: 950px;
+      margin: 0 auto;
+      padding: 48px 30px 32px;
+    }
+    .page-title {
+      margin: 0 0 32px;
+      font-size: clamp(28px, 4vw, 34px);
+      font-weight: 650;
+      letter-spacing: -0.035em;
+      line-height: 1.2;
+    }
+    /* One section per publication year. Add new articles within its .year-list. */
+    .year-group {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      column-gap: 28px;
+      align-items: start;
+      padding: 26px 0 30px;
+      border-top: 1px solid var(--rule);
+    }
+    .year-heading {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.45;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+    .year-list { display: grid; gap: 23px; }
+    .publication { min-width: 0; }
+    .paper-title {
+      margin: 0 0 4px;
+      font-size: 16px;
+      line-height: 1.5;
+      font-weight: 600;
+      overflow-wrap: break-word;
+    }
+    .paper-title a { text-decoration: none; }
+    .paper-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .paper-authors {
+      margin: 0 0 2px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: #434e5a;
+    }
+    .paper-authors strong { color: var(--ink); font-weight: 700; }
+    .paper-citation {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .paper-language { margin-left: 6px; font-size: 13px; }
+    .site-footer {
+      max-width: 950px;
+      margin: 0 auto;
+      padding: 0 30px 25px;
+      text-align: right;
+      font-size: 11px;
+    }
+    .site-footer a { color: #697584; text-decoration: none; }
+    .site-footer a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      .nav-inner { padding: 0 5px; }
+      .nav-inner a { padding-left: 13px; padding-right: 13px; font-size: 15px; }
+      .publications-page { padding: 30px 20px 22px; }
+      .page-title { margin-bottom: 24px; }
+      .year-group { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 19px 0 25px; }
+      .year-list { gap: 20px; }
+      .site-footer { padding-right: 20px; padding-left: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html">Home</a>
+      <a href="Publication.html" aria-current="page">Publication</a>
+      <a href="Teaching.html">Teaching</a>
+    </div>
+  </nav>
+
+  <main class="publications-page">
+    <h1 class="page-title">Publications</h1>
+
+    <!-- 2026 -->
+    <section class="year-group" aria-labelledby="year-2026">
+      <h2 class="year-heading" id="year-2026">2026</h2>
+      <div class="year-list">
+        <article class="publication">
+          <h3 class="paper-title">
+            <a href="https://onlinelibrary.wiley.com/doi/10.1002/ajae.70095" target="_blank" rel="noopener noreferrer">Evaluating Optimal Farm Management of Phosphorus Fertilizer Inputs with Partial Observability of Legacy Soil Stocks</a>
+          </h3>
+          <p class="paper-authors"><strong>Chanheung Cho</strong>, Zachary S Brown, David M Kling, Luke Gatiboni, Justin S Baker</p>
+          <p class="paper-citation"><em>American Journal of Agricultural Economics</em>.</p>
+        </article>
+
+        <article class="publication">
+          <h3 class="paper-title">
+            <a href="https://iopscience.iop.org/article/10.1088/2515-7620/ae9f32" target="_blank" rel="noopener noreferrer">Heterogeneous Effects of Distressed Utilities Policy on Wastewater Compliance</a>
+          </h3>
+          <p class="paper-authors">Younghyeon Jeon, <strong>Chanheung Cho</strong></p>
+          <p class="paper-citation"><em>Environmental Research Communications</em>, 8.</p>
+        </article>
+
+        <article class="publication">
+          <h3 class="paper-title">
+            <a href="https://www.sciencedirect.com/science/article/pii/S0140988326002227?via%3Dihub" target="_blank" rel="noopener noreferrer">Regional Synchronization in Energy-Related Carbon Dioxide Emissions</a>
+          </h3>
+          <p class="paper-authors"><strong>Chanheung Cho</strong></p>
+          <p class="paper-citation"><em>Energy Economics</em>, 158.</p>
+        </article>
+
+        <article class="publication">
+          <h3 class="paper-title">
+            <a href="https://link.springer.com/article/10.1007/s10640-026-01075-4" target="_blank" rel="noopener noreferrer">Effect of a Policy Intervention to Stimulate Lead Service Line Replacement: Evidence from Wisconsin</a>
+          </h3>
+          <p class="paper-authors"><strong>Chanheung Cho</strong>, Younghyeon Jeon</p>
+          <p class="paper-citation"><em>Environmental and Resource Economics</em>, 89.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 2025 -->
+    <section class="year-group" aria-labelledby="year-2025">
+      <h2 class="year-heading" id="year-2025">2025</h2>
+      <div class="year-list">
+        <article class="publication">
+          <h3 class="paper-title">
+            <a href="https://www.sciencedirect.com/science/article/pii/S0165176525001983" target="_blank" rel="noopener noreferrer">Human Right to Water Act and Drinking Water Compliance: A Synthetic Control Approach</a>
+          </h3>
+          <p class="paper-authors"><strong>Chanheung Cho</strong></p>
+          <p class="paper-citation"><em>Economics Letters</em>, 253.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 2024 -->
+    <section class="year-group" aria-labelledby="year-2024">
+      <h2 class="year-heading" id="year-2024">2024</h2>
+      <div class="year-list">
+        <article class="publication">
+          <h3 class="paper-title">
+            <a href="https://scijournals.onlinelibrary.wiley.com/doi/10.1002/ps.8086" target="_blank" rel="noopener noreferrer">Economic Optimization of Wolbachia-infected Aedes aegypti Release to Prevent Dengue</a>
+          </h3>
+          <p class="paper-authors">Brandon D Hollingsworth, <strong>Chanheung Cho</strong>, Michael Vella, Hyeongyul Roh, Julian Sass, Alun L Lloyd, Zachary S Brown</p>
+          <p class="paper-citation"><em>Pest Management Science</em>, 80.</p>
+        </article>
+
+        <article class="publication">
+          <h3 class="paper-title">
+            <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/jaa2.107" target="_blank" rel="noopener noreferrer">Developing Practical Measures of the Price of Pesticide Resistance: A Flexible Computational Framework with Global Sensitivity Analysis</a>
+          </h3>
+          <p class="paper-authors"><strong>Chanheung Cho</strong>, Zachary S Brown, Kevin Gross, Daniel Tregeagle</p>
+          <p class="paper-citation"><em>Journal of the Agricultural and Applied Economics Association</em>, 3.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 2017 -->
+    <section class="year-group" aria-labelledby="year-2017">
+      <h2 class="year-heading" id="year-2017">2017</h2>
+      <div class="year-list">
+        <article class="publication" lang="ko">
+          <h3 class="paper-title">
+            <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002235679" target="_blank" rel="noopener noreferrer">영화의 흥행성과 수직계열화된 극장의 상영기회 배분</a>
+          </h3>
+          <p class="paper-authors"><strong>조찬흥</strong>, 김성환</p>
+          <p class="paper-citation"><em>산업조직연구</em>, 25. <span class="paper-language" lang="en">(in Korean)</span></p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a href="https://github.com/mavroudisv/plain-academic">Plain Academic</a>
+  </footer>
+</body>
+</html>
