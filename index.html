@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chanheung Cho</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="/assets/favicons/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg">
+  <link rel="shortcut icon" href="/assets/favicons/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+
+  <style>
+    body {
+      font-family: "Lato", Arial, "Noto Sans KR", sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.65;
+      color: #414141;
+      background: #fff;
+    }
+
+    .site-container { max-width: 950px; }
+    .navbar { margin-bottom: 0; }
+    .navbar-nav > li > a { font-size: 16px; }
+    .home-page { padding-top: 36px; padding-bottom: 45px; }
+
+    a { color: #32658c; text-decoration: none; }
+    a:hover { color: #244b69; text-decoration: underline; }
+    a:focus-visible { outline: 2px solid #32658c; outline-offset: 4px; }
+
+    /* Profile */
+    .profile {
+      display: flex;
+      align-items: flex-start;
+      gap: 42px;
+      margin-bottom: 36px;
+    }
+
+    .profile-photo {
+      flex: 0 0 180px;
+      margin: 3px 0 0;
+    }
+
+    .profile-photo img {
+      display: block;
+      width: 180px;
+      height: 180px;
+      max-width: 100%;
+      object-fit: cover;
+    }
+
+    .profile-info { flex: 1; min-width: 0; }
+
+    .profile-name {
+      margin: 0 0 12px;
+      font-size: 28px;
+      line-height: 1.3;
+      font-weight: 400;
+      color: #333333;
+    }
+
+    .affiliation { margin: 0 0 15px; line-height: 1.65; }
+    .profile-details { margin: 0 0 15px; }
+    .profile-details > div + div { margin-top: 4px; }
+    .detail-label { color: #737373; font-weight: 400; }
+
+    .profile-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      margin: 0;
+    }
+
+    /* Research in Progress */
+    .section-title {
+      margin: 0 0 20px;
+      font-size: 22px;
+      line-height: 1.3;
+      font-weight: 400;
+      color: #333333;
+    }
+
+    .research-list {
+      border-top: 1px solid #e8e8e8;
+      padding-top: 22px;
+    }
+
+    .paper + .paper { margin-top: 20px; }
+
+    .paper-title {
+      margin: 0 0 3px;
+      font-size: 14px;
+      line-height: 1.6;
+      font-weight: 400;
+      overflow-wrap: break-word;
+    }
+
+    .paper-authors {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 400;
+      color: #737373;
+    }
+
+    /* Template credit */
+    .site-footer {
+      margin-top: 35px;
+      padding-top: 12px;
+      border-top: 1px solid #eeeeee;
+      text-align: right;
+      font-size: 10px;
+    }
+
+    .site-footer a { color: #767676; }
+
+    /* Mobile layout */
+    @media (max-width: 600px) {
+      .home-page { padding-top: 25px; padding-bottom: 30px; }
+      .profile { display: block; margin-bottom: 30px; }
+      .profile-photo { margin: 0 0 20px; }
+      .profile-photo img { width: 150px; height: 150px; }
+      .profile-name { font-size: 25px; }
+      .section-title { font-size: 20px; }
+      .research-list { padding-top: 18px; }
+      .paper + .paper { margin-top: 18px; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-default navbar-static-top" aria-label="Main navigation">
+    <div class="container site-container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed"
+                data-toggle="collapse" data-target="#main-navigation"
+                aria-expanded="false" aria-controls="main-navigation">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="main-navigation">
+        <ul class="nav navbar-nav">
+          <li class="active"><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="Publication.html">Publication</a></li>
+          <li><a href="Teaching.html">Teaching</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container site-container home-page">
+
+    <!-- Profile -->
+    <section class="profile" aria-labelledby="profile-name">
+      <div class="profile-photo">
+        <img src="/assets/profile.png" alt="Chanheung Cho" width="180" height="180">
+      </div>
+
+      <div class="profile-info">
+        <h1 class="profile-name" id="profile-name">Chanheung Cho</h1>
+
+        <p class="affiliation">
+          Associate Research Fellow<br>
+          Department of Energy Cooperation Strategy Research<br>
+          Korea Energy Economics Institute
+        </p>
+
+        <div class="profile-details">
+          <div><span class="detail-label">Research Fields:</span> Environmental and Resource Economics, Agricultural Resource</div>
+          <div><span class="detail-label">Email:</span> ccho0627 [at] keei.re.kr</div>
+        </div>
+
+        <p class="profile-links">
+          <a href="https://drive.google.com/file/d/1ogwYmXJu7IcGXCW11vWxJ-831BBwe2Ar/view" target="_blank" rel="noopener noreferrer">Curriculum Vitae</a>
+          <a href="https://scholar.google.com/citations?user=-6ybv-4AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Research in Progress: no year grouping -->
+    <section aria-labelledby="research-title">
+      <h2 class="section-title" id="research-title">Research in Progress</h2>
+
+      <div class="research-list">
+
+        <article class="paper">
+          <h3 class="paper-title">
+            <a href="https://ageconsearch.umn.edu/record/360742?ln=en&amp;v=pdf" target="_blank" rel="noopener noreferrer">Optimal Phosphorus Management in a Transboundary Setting: A Dynamic Game Approach</a>
+          </h3>
+          <p class="paper-authors">Chanheung Cho, Nathan Schunk, Zachary S Brown, Brent Sohngen, Justin S Baker</p>
+        </article>
+
+        <article class="paper">
+          <h3 class="paper-title">
+            <a href="/assets/WP__Carbon_Emission___SDID.pdf" target="_blank" rel="noopener noreferrer">Enforcing Clean Air, Achieving Climate Benefits</a>
+          </h3>
+          <p class="paper-authors">Chanheung Cho, Justin S Baker, Richard Manner</p>
+        </article>
+
+        <article class="paper">
+          <h3 class="paper-title">
+            <a href="https://drive.google.com/file/d/1XMJp-7CMe5-_OtTxJnfFRa48qUd3NNva/view" target="_blank" rel="noopener noreferrer">Brand Experience and Package Size in Dynamic Consumer Choice</a>
+          </h3>
+          <p class="paper-authors">Nahyeon Bak, Daisoon Kim, Chanheung Cho</p>
+        </article>
+
+        <article class="paper">
+          <h3 class="paper-title">
+            <a href="https://ageconsearch.umn.edu/record/404318/?v=pdf" target="_blank" rel="noopener noreferrer">Global Commodity Shocks and Fertilizer Price Dynamics</a>
+          </h3>
+          <p class="paper-authors">Nathan Schunk, Chanheung Cho, Justin S Baker</p>
+        </article>
+
+        <article class="paper">
+          <!-- No URL provided yet; display a non-clickable title. -->
+          <h3 class="paper-title">Estimation of Commodity-level Demand across Countries: An EASI Application</h3>
+          <p class="paper-authors">Younghyeon Jeon, Wyatt Thompson, Hoa Hoang, Chanheung Cho</p>
+        </article>
+
+        <article class="paper">
+          <h3 class="paper-title">
+            <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7569900" target="_blank" rel="noopener noreferrer">From Synchronization to Divergence: Global Cereal Market Linkages Surrounding the Russia-Ukraine Conflict</a>
+          </h3>
+          <p class="paper-authors">Younghyeon Jeon, Chanheung Cho, Wyatt Thompson</p>
+        </article>
+
+        <article class="paper">
+          <h3 class="paper-title">
+            <a href="https://ageconsearch.umn.edu/record/404397/?v=pdf" target="_blank" rel="noopener noreferrer">Soil Capital Investment and Optimal Cover Crop Choice</a>
+          </h3>
+          <p class="paper-authors">Zachary S Brown, Le Chen, Chanheung Cho, Roderick M Rejesus</p>
+        </article>
+
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <a href="https://github.com/mavroudisv/plain-academic" target="_blank" rel="noopener noreferrer">Plain Academic</a>
+    </footer>
+
+  </main>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+</body>
+</html>
